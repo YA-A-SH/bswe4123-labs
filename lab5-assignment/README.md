@@ -1,6 +1,6 @@
 # Lab Assignment 5 - A Safe Client for the Exams Office
 
-**Name:** ______________________  **Student ID:** ______________  **Course:** BSWE4123
+**Name:** yaser ali shagfa   
 
 This folder contains a command-line client for the Exams Office (`exams.py`), the two services
 from Labs 3 and 4, and the scripts I use to test them. The new work in this lab is: the client,
